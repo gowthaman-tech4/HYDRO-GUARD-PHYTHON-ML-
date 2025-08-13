@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hydra Guard - Smart Reminder System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div class="login-container" id="loginPage">
+        <div class="login-image">
+            <!-- Image background is set in CSS -->
+        </div>
+        <div class = "background">
+            <img src ="GrandmaGrandpa.png" alt = "img" >
+
+        </div>
+        <div class="login-form">
+            <div class="logo">
+                <img src="WhatsApp Image 2025-03-10 at 01.14.28_d769d1d0.jpg" alt="Hydra Guard Logo">
+                <h2>Hydra Guard</h2>
+            </div>
+            <h1>Welcome Back</h1>
+            <p>The smart reminder system that helps manage restroom schedules efficiently, providing greater independence and improved quality of life.</p>
+            
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email">
+            </div>
+            
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password">
+            </div>
+            
+            <button class="login-btn" onclick="showDashboard()">Sign In</button>
+            
+            <div class="forgot-password">
+                <a href="#">Forgot your password?</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Dashboard -->
+    <div class="dashboard" id="dashboardPage">
+        <header>
+            <nav>
+                <div class="nav-logo">
+                    <img src="C:\Users\SAI RAM KRISHNA\Downloads\img\WhatsApp Image 2025-03-10 at 01.14.28_d769d1d0.jpg" alt="Hydra Guard Logo" style="width: 40px; height: 40px;">
+                    <h2>Hydra Guard</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#" class="active">Dashboard</a></li>
+                    <li><a href="#">Reminders</a></li>
+                    <li><a href="#">Analytics</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+                <div class="profile">
+                    <img src="dummyUser.jpg" alt="Profile" style="width: 40px; height: 40px; border-radius: 50%;">
+                </div>
+            </nav>
+        </header>
+        
+        <div class="container">
+            <div class="dashboard-container">
+                <!-- Reminders Section -->
+                <div class="card reminders-section">
+                    <h3 class="card-title">Manage Your Reminders</h3>
+                    <div class="reminder-form">
+                        <input type="text" placeholder="Enter reminder title">
+                        <input type="datetime-local">
+                        <button>Add Reminder</button>
+                    </div>
+                    <div class="upcoming-reminders">
+                        <h3 class="card-title">Your Upcoming Reminders</h3>
+                        <div class="reminder-item">
+                            <h4>Morning Restroom Break</h4>
+                            <p>Today, 07:30 AM</p>
+                        </div>
+                        <div class="reminder-item">
+                            <h4>Afternoon Hydration</h4>
+                            <p>Today, 02:00 PM</p>
+                        </div>
+                        <div class="reminder-item">
+                            <h4>Evening Restroom Break</h4>
+                            <p>Today, 08:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Prediction Section -->
+                <div class="card prediction-section">
+                    <h3 class="card-title">Predict Urination Time</h3>
+                    <div class="prediction-form">
+                        <div class="input-field">
+                            <label for="age">Age:</label>
+                            <input type="number" id="age" placeholder="Enter your age">
+                        </div>
+                        <div class="input-field">
+                            <label for="gender">Gender:</label>
+                            <select id="gender">
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="input-field">
+                            <label for="calories">Calories Burned:</label>
+                            <input type="number" id="calories" placeholder="Calories burned">
+                        </div>
+                        <div class="input-field">
+                            <label for="water">Water Intake (Liters):</label>
+                            <input type="number" id="water" placeholder="Water intake">
+                        </div>
+                        <div class="input-field">
+                            <label for="weight">Body Weight (kg):</label>
+                            <input type="number" id="weight" placeholder="Body weight">
+                        </div>
+                        <div class="input-field">
+                            <label for="height">Height (meters):</label>
+                            <input type="number" id="height" placeholder="Height">
+                        </div>
+                        <div class="input-field">
+                            <label for="diabetes">Diabetes:</label>
+                            <select id="diabetes">
+                                <option value="yes">Yes</option>
+                                <option value="no">No</option>
+                            </select>
+                        </div>
+                        <div class="input-field">
+                            <label for="medication">Climate:</label>
+                            <input type="text" id="medication" placeholder="Enter Climate">
+                        </div>
+                        <button class="prediction-btn">Predict</button>
+                    </div>
+                </div>
+                
+                <!-- Fitness Tracker Section -->
+                <div class="card fitness-section">
+                    <h3 class="card-title">Fitness Overview</h3>
+                    <div class="fitness-overview_device">
+                        <!-- Calorie Burning Section -->
+                        <div <!-- Fitness Tracker Section -->
+                            <div class="card fitness-section">
+                                <h3 class="card-title">Health Overview</h3>
+                                <div class="fitness-overview">
+                                    <div class="metrics-grid">
+                                        <div class="metric-card">
+                                            <div class="metric-icon calories">
+                                                <i class="icon-flame"></i>
+                                            </div>
+                                            <div class="metric-value">0</div>
+                                            <div class="metric-label">CALORIES</div>
+                                        </div>
+                                        
+                                        <div class="metric-card">
+                                            <div class="metric-icon active">
+                                                <i class="icon-running"></i>
+                                            </div>
+                                            <div class="metric-value">0 <span class="unit">min</span></div>
+                                            <div class="metric-label">EXCERCISE</div>
+                                        </div>
+                                        
+                                        <div class="metric-card">
+                                            <div class="metric-icon spo2">
+                                                <i class="icon-drop"></i>
+                                            </div>
+                                            <div class="metric-value">0 <span class="unit">%</span></div>
+                                            <div class="metric-label">WATER INTAKE</div>
+                                        </div>
+                                        
+                                        <div class="metric-card">
+                                            <div class="metric-icon stress">
+                                                <i class="icon-stress"></i>
+                                            </div>
+                                            <div class="metric-value">0 <span class="unit">%</span></div>
+                                            <div class="metric-label">HEART</div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+            
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div>
+    <div class="setup-container">
+    <h1 class="setup-title">Instructions</h1>
+    <p class="setup-description">If your watch is connected to your phone's Bluetooth directly, Please disconnect before you proceed.</p>
+    
+    <div class="setup-images">
+        <div class="bottle-image">
+            <img src="WhatsApp Image 2025-03-10 at 11.11.02_5233359b.jpg" alt="HidrateSpark Smart Water Bottle" width="300px" height="500px" />
+        </div>
+        <div class="app-image">
+            <img src="WhatsApp Image 2025-03-10 at 11.11.03_f85114b7.jpg" alt="HidrateSpark App and Watch Interface" width="300px" height="500px" />
+        </div>
+    </div>
+    
+    <div class="setup-circle">
+        <div class="setup-phone">
+            <div class="setup-phone-notch"></div>
+            <div class="setup-phone-screen">
+                <div class="setup-bluetooth-toggle">
+                    <span class="setup-bluetooth-text">Bluetooth</span>
+                    <div class="setup-toggle">
+                        <div class="setup-toggle-button"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="setup-watch">
+            <div class="setup-watch-body">
+                <div class="setup-watch-button">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"/>
+                    </svg>
+                </div>
+                <div class="setup-watch-band-top"></div>
+                <div class="setup-watch-band-bottom"></div>
+            </div>
+        </div>
+    </div>
+    
+    <button class="setup-button">Set Up</button>
+</div>
+    <div class="exercise">
+        <h2>Recommended Exercises</h2>
+        <div class="exercise-container1">
+            <h3>Exercise : Pelvic Floor Strength</h3>
+            <img src="https://images.ctfassets.net/dx576y4fanif/7CxpLXVsprkwQubdxwyVxe/55bc2df394ea3e0a684572dbea69c762/Featured-Developing-a-Pelvic-Floor-Exercise-Routine.jpg" alt="dig">
+            <p>Pelvic floor strength refers to the strength of the muscles that support the pelvic organs, including the bladder, uterus, and rectum. These muscles help control bladder and bowel movements, support the spine, and play a vital role in sexual function</p>
+            <br>
+            <br>
+           <button><strong ><a href="https://youtu.be/hep3KWfo648?si=uX2Y1YwyZbMJCBmT">CLICK HERE TO WATCH VIDEO</a></strong></button>
+        </div>
+        <div class="exercise-container2">
+            <h3>Exercise : Elevate Legs</h3>
+            <img src="https://images.squarespace-cdn.com/content/v1/5652f717e4b0070eb05c2f63/1652352684979-132S62AVBLOOY76DYTOR/knee+extensions+for+seniors+over+60+Mike+Kutcher" alt="dig2">
+            <p>Elevating your legs means raising your legs above the level of your heart to improve blood circulation, reduce swelling, and relieve pressure from the lower body. This position is commonly recommended for relaxation, reducing leg pain, improving blood flow, and muscle recovery</p>
+            <button><strong ><a href="https://youtu.be/U4c9CjImXUw?si=kA3dRcLAaaQF9uey">CLICK HERE TO WATCH VIDEO</a></strong></button>
+        </div>
+    </div>
+    </div>
+
+
+  
+
+    <!-- Chatbot -->
+    <div class="chat-icon" onclick="toggleChat()">
+        <img src="WhatsApp Image 2025-03-10 at 01.05.54_c13b9fc2.jpg" alt="Chat Icon">
+    </div>
+    <div class="chat-popup" id="chatPopup">
+        <div class="chat-header">
+            Chat Support
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot">
+                Hello! How can I assist you today?
+            </div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="chatInput" placeholder="Type a message...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

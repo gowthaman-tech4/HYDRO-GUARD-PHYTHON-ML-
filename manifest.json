@@ -1,0 +1,21 @@
+{
+    "short_name": "Hydra Guard",
+    "name": "Hydra Guard - Smart Reminder System",
+    "description": "A smart reminder system for managing restroom schedules efficiently.",
+    "icons": [
+      {
+        "src": "/api/placeholder/192/192",
+        "type": "image/png",
+        "sizes": "192x192"
+      },
+      {
+        "src": "/api/placeholder/512/512",
+        "type": "image/png",
+        "sizes": "512x512"
+      }
+    ],
+    "start_url": "/",
+    "display": "standalone",
+    "theme_color": "#1E88E5",
+    "background_color": "#121212"
+  }
